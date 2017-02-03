@@ -1,1 +1,31 @@
-Welcome to the documentation wiki!
+**Daily Fat Control** is a free and OpenSource Android app + Garmin app to help users daily control their calories consumed and calories spent. For this, the Garmin app automatically sync the historic of burned calories and the user will need to manually log his meals calories.
+
+I started this app after getting at a value of about 28% body fat, which I felt my health and visual were really bad at that point. This is not the first time I were able to loose body fat and weight counting the calories, but this time I decided to build my own app as OpenSource that I can improve and share with others, and make it with focus on calories counting.
+
+![](https://cloud.githubusercontent.com/assets/147128/22374464/32e1954a-e49e-11e6-88a6-7b91a8c842e5.png)
+
+![](https://cloud.githubusercontent.com/assets/147128/22374366/d536e42c-e49d-11e6-83c7-3e4b42a8f618.png)
+
+![](https://cloud.githubusercontent.com/assets/147128/22374364/d53666aa-e49d-11e6-8458-6ed7c15517cb.png)
+
+# How to install
+* download the apps here: https://github.com/DailyFatControl/documentation/releases
+* copy the Android app APK file to SDCard and install it
+* copy the Garmin watchapp PRG file to Garmin device on the folder apps
+
+# How to use it
+* start the Daily Fat Control Garmin watchapp and make sure the Garmin app is running and there is connection to Garmin VivoActive HR
+* start the Daily Fat Control Android app and on menu select "Connect to device". There you should see your Garmin VivoActive HR (you will need to make this step only once)
+* start by logging some food
+* your calories spent calories will automatically be logged by the Garmin watchapp (you should see the little bluetooth icon when the device is connect and the time from last synchronization - every 2 minutes). You can also start manually the synchronization by clicking long press on menu button of Garmin VivoActive HR.
+
+# Help / support
+I will be happy to help users, please post your message on [this Garmin forum thread](https://forums.garmin.com/showthread.php?369174-Daily-Fat-Control-app-help-thread).
+
+# Notes
+* Your data like meals log and heart rate used to calculate the spent calories, are stored on sqlite files on your Android database folder (this is a standard). Later the app may be improved to put this files on SDCard and so you can easily backup them and simple synchronize with services like Dropbox. Right now you can use Android Root Explorer to copy and backup this files. You can edit the files as you wish using many free apps to manage sqlite files, like _DB Browser for SQLite_ on Linux Ubuntu.
+
+# Thanks to
+The devs at Garmin forum like:
+* [TRAVIS-VITEK](https://forums.garmin.com/member.php?111821-TRAVIS-VITEK)
+* [jim_m_58](https://forums.garmin.com/member.php?313012-jim_m_58)
