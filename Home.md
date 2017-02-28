@@ -1,4 +1,12 @@
-**Daily Fat Control** is a free and OpenSource Android app + Garmin app to help users daily control their calories consumed and calories spent. For this, the Garmin app automatically sync the historic of burned calories and the user will need to manually log his meals calories.
+**Daily Fat Control** is a pair of free and OpenSource Android app and Garmin Connect IQ app, to help users daily control their calories consumed and calories spent. By controling the balance of calories consumed VS calories spent, is possible to manage the amount of fat store on the body in the form of fat.
+
+﻿Daily Fat Control have a strong focus on calories balance and heart rate values (for instance, no steps values are used). Calories spent are calculated only based on the user heart rate, weight, height and age, using well know scientific formulas. The calculated values are near the ones calculated from Garmin.
+
+The Garmin Connect IQ app shows in real time the calories balance and also the heart rate value for when the user is doing sports. This means the user can go swimming, run, walking, etc and don't need to use the phone during the sports.
+
+The calories spent are automatically tracked 24h over 24h. This values are automatically synchronized with the Android app, where the user can log his meals and see the calories balance with a historic graph.
+
+**Motivation**
 
 I started this app after getting at a value of about 28% body fat, which I felt my health and visual were really bad at that point. This is not the first time I were able to loose body fat and weight counting the calories, but this time I decided to build my own app as OpenSource that I can improve and share with others, and make it with focus on calories counting.
 
