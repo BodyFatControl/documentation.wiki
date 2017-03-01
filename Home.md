@@ -1,6 +1,6 @@
-**Daily Fat Control** is a pair of free and OpenSource Android app and Garmin Connect IQ app, to help users daily control their calories consumed and calories spent. By controling the balance of calories consumed VS calories spent, is possible to manage the amount of fat store on the body in the form of fat.
+**Body Fat Control** is a pair of free and OpenSource Android app and Garmin Connect IQ app, to help users daily control their calories consumed and calories spent. By controlling the balance of calories consumed VS calories spent, is possible to manage the amount of fat store on the body in the form of fat.
 
-﻿Daily Fat Control have a strong focus on calories balance and heart rate values (for instance, no steps values are used). Calories spent are calculated only based on the user heart rate, weight, height and age, using well know scientific formulas. The calculated values are near the ones calculated from Garmin.
+Body Fat Control have a strong focus on calories balance and heart rate values (for instance, no steps values are used). Calories spent are calculated only based on the user heart rate, weight, height and age, using well know scientific formulas. The calculated values are near the ones calculated from Garmin.
 
 The Garmin Connect IQ app shows in real time the calories balance and also the heart rate value for when the user is doing sports. This means the user can go swimming, run, walking, etc and don't need to use the phone during the sports.
 
@@ -22,8 +22,8 @@ I started this app after getting at a value of about 28% body fat, which I felt 
 * copy the Garmin watchapp PRG file to Garmin device on the folder apps
 
 # How to use it
-* start the Daily Fat Control Garmin watchapp and make sure the Garmin app is running and there is connection to Garmin VivoActive HR
-* start the Daily Fat Control Android app and on menu select "Connect to device". There you should see your Garmin VivoActive HR (you will need to make this step only once)
+* start the Body Fat Control Garmin watchapp and make sure the Garmin app is running and there is connection to Garmin VivoActive HR
+* start the Body Fat Control Android app and on menu select "Connect to device". There you should see your Garmin VivoActive HR (you will need to make this step only once)
 * start by logging some food
 * your calories spent calories will automatically be logged by the Garmin watchapp (you should see the little bluetooth icon when the device is connect and the time from last synchronization - every 2 minutes). You can also start manually the synchronization by clicking long press on menu button of Garmin VivoActive HR.
 
