@@ -20,11 +20,13 @@ The Garmin Connect IQ app shows in real time the calories balance and also the h
 The calories spent are automatically tracked 24h over 24h. This values are automatically synchronized with the Android app, where the user can log his meals and see the calories balance with a historic graph.
 
 Garmin vívoactive HR app screenshots:
+
 ![](https://cloud.githubusercontent.com/assets/147128/23651135/76d1e862-031c-11e7-9c5f-a82e50f9be66.png)
 
 ![](https://cloud.githubusercontent.com/assets/147128/23651134/76d0f952-031c-11e7-9f74-01d221cab49a.png)
 
 Android app screenshots:
+
 ![](https://cloud.githubusercontent.com/assets/147128/22374464/32e1954a-e49e-11e6-88a6-7b91a8c842e5.png)
 
 ![](https://cloud.githubusercontent.com/assets/147128/22374366/d536e42c-e49d-11e6-83c7-3e4b42a8f618.png)
