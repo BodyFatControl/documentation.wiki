@@ -6,6 +6,12 @@ The Garmin Connect IQ app shows in real time the calories balance and also the h
 
 The calories spent are automatically tracked 24h over 24h. This values are automatically synchronized with the Android app, where the user can log his meals and see the calories balance with a historic graph.
 
+Garmin app: https://github.com/BodyFatControl/garmin_watchface/releases/download/v0.8.1/body_fat_control.prg
+
+![](https://cloud.githubusercontent.com/assets/147128/23651135/76d1e862-031c-11e7-9c5f-a82e50f9be66.png)
+
+![](https://cloud.githubusercontent.com/assets/147128/23651134/76d0f952-031c-11e7-9f74-01d221cab49a.png)
+
 **Motivation**
 
 I started this app after getting at a value of about 28% body fat, which I felt my health and visual were really bad at that point. This is not the first time I were able to loose body fat and weight counting the calories, but this time I decided to build my own app as OpenSource that I can improve and share with others, and make it with focus on calories counting.
