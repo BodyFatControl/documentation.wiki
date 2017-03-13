@@ -1,11 +1,12 @@
-**Body Fat Control** is a free and OpenSource Android app and Garmin app, to help users daily control their balance of calories consumed versus calories spent. By controlling this balance is possible to manage the amount of fat stored on the body. From my experience, is important to control the balance/quantity of calories and also the "quality of food" - for instance, the impact of eating 400kcals of sugar or the same 400kcals of a whole wheat bread should be very different!!
+**Body Fat Control** is a free and OpenSource Android app and Garmin app, to help users daily control their balance of calories consumed versus calories spent. By controlling this balance is possible to manage the amount of fat stored on the body.
+From my experience, is important to control the balance/quantity of calories and also the "quality of food" - for instance, eating 400kcals of a whole wheat bread is preferable than eating the same amount of 400kcals of sweet cake. Resuming: control the calories consumed versus calories spent and also prefer health food.
 
 **How it works**
 * The Body Fat Control app running on [Garmin vívoactive HR](https://buy.garmin.com/en-US/US/p/538374) measures automatically the calories spent by the user and syncs this information with the Android app
 * The user logs his meals on the Android Body Fat Control app and will see the historic graph of the day with the consumed calories and the spent calories
 * On the app running on Garmin vívoactive HR, the user can also see in real time the heart rate including the heart rate zones
 
-To close the loop is recommended the users to measure theirs body fat. I recommend using the [Skulpt Scanner](https://www.skulpt.me/) - I measure everyday my muscles (mainly the ABS) using Skulpt Scanner.
+To verify the results/close the loop is recommended the users to measure theirs body fat. I recommend using the [Skulpt Scanner](https://www.skulpt.me/) - I measure everyday my muscles (mainly the ABS) using Skulpt Scanner.
 
 **How to install the apps**
 * For the Android app, please install the app from the [Google Play Store here](https://play.google.com/store/apps/details?id=combodyfatcontrol.httpsgithub.bodyfatcontrol.release&hl=en)
