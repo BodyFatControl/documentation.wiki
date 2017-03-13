@@ -42,7 +42,7 @@ I started this app after getting at a value of about 28% body fat, which I felt 
 I will be happy to help users, please post your message on [this Garmin forum thread](https://forums.garmin.com/showthread.php?369174-Daily-Fat-Control-app-help-thread).
 
 # Notes
-* Your data like meals log and heart rate used to calculate the spent calories, are stored on sqlite files on your Android folder /sdcard/daily_fat_control. This way you can easily backup them and simple synchronize with services like Dropbox. You can edit the files as you wish using many free apps to manage sqlite files, like _DB Browser for SQLite_ on Linux Ubuntu.
+* Your data like meals log and heart rate used to calculate the spent calories, are stored on sqlite files on your Android folder /sdcard/body_fat_control. This way you can easily backup them and simple synchronize with services like Dropbox. You can edit the files as you wish using many free apps to manage sqlite files, like _DB Browser for SQLite_ on Linux Ubuntu.
 * The app reads the UserProfile info from your Garmin device and store this info on the database. There you will find the information like your weight, registered daily. If you own like me an Withings wifi scale, you can connect it to MyFitnessPal and then connect MyFitnessPal to Garmin, this way your weight will be automatically updated when you weight yourself.
 
 # Thanks to
