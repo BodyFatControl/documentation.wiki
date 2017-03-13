@@ -5,7 +5,6 @@ From my experience, is important to control the balance/quantity of calories and
 **How it works**
 * The Body Fat Control app running on [Garmin vívoactive HR](https://buy.garmin.com/en-US/US/p/538374) measures automatically the calories spent by the user and syncs this information with the Android app
 * The user logs his meals on the Android Body Fat Control app and will see the historic graph of the day with the consumed calories and the spent calories
-* On the app running on Garmin vívoactive HR, the user can also see in real time the heart rate including the heart rate zones
 
 To verify the results/close the loop is recommended the users to measure theirs body fat. I recommend using the [Skulpt Scanner](https://www.skulpt.me/) - I measure everyday my muscles (mainly the ABS) using Skulpt Scanner.
 
@@ -45,6 +44,7 @@ I will be happy to help users, please post your message on [this Garmin forum th
 # Notes
 * Your data like meals log and heart rate used to calculate the spent calories, are stored on sqlite files on your Android folder /sdcard/body_fat_control. This way you can easily backup them and simple synchronize with services like Dropbox. You can edit the files as you wish using many free apps to manage sqlite files, like _DB Browser for SQLite_ on Linux Ubuntu.
 * The app reads the UserProfile info from your Garmin device and store this info on the database. There you will find the information like your weight, registered daily. If you own like me an Withings wifi scale, you can connect it to MyFitnessPal and then connect MyFitnessPal to Garmin, this way your weight will be automatically updated when you weight yourself.
+* On the app running on Garmin vívoactive HR, the user can also see in real time the heart rate including the heart rate zones
 
 # Thanks to
 The devs at Garmin forum like:
