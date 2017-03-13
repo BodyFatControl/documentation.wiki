@@ -1,4 +1,5 @@
-**Body Fat Control** is a free and OpenSource Android app and Garmin app, to help users daily control their balance of calories consumed versus calories spent. By controlling this balance is possible to manage the amount of fat stored on the body.<br>
+**Body Fat Control** is a free and OpenSource Android app and Garmin app, to help users daily control their balance of calories consumed versus calories spent. By controlling this balance is possible to manage the amount of fat stored on the body.
+
 From my experience, is important to control the balance/quantity of calories and also the "quality of food" - for instance, eating 400kcals of a whole wheat bread is preferable than eating the same amount of 400kcals of sweet cake. Resuming: control the calories consumed versus calories spent and also prefer health food.
 
 **How it works**
