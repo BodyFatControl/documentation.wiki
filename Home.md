@@ -9,8 +9,8 @@ From my experience, is important to control the balance/quantity of calories and
 To verify the results/close the loop is recommended the users to measure theirs body fat. I recommend using the [Skulpt Scanner](https://www.skulpt.me/) - I measure everyday my muscles (mainly the ABS) using Skulpt Scanner.
 
 **How to install the apps**
-* For the Android app, please install the app from the [Google Play Store here](https://play.google.com/store/apps/details?id=combodyfatcontrol.httpsgithub.bodyfatcontrol.release&hl=en)
-* The Body Fat Control app running on Garmin vívoactive HR should be installed manually (in future will be from the app store). Connect your Garmin vívoactive HR to PC; download and copy the [Garmin app file](https://github.com/BodyFatControl/garmin_watchface/releases/download/v0.8.1/body_fat_control.prg) to your Garmin vívoactive folder "APPS"; unmount/eject and the app should be ready to use
+* for the Android app, please install the app from the [Google Play Store here](https://play.google.com/store/apps/details?id=combodyfatcontrol.httpsgithub.bodyfatcontrol.release&hl=en)
+* for the Garmin vívoactive HR app, please install the app from the [Garmin Connect IQ Store here](https://apps.garmin.com/en-US/apps/ef509adc-a33a-4dec-9cb4-3a4b263ff471)
 
 **More information about Body Fat Control**
 
